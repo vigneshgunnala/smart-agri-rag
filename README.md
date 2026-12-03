@@ -6,10 +6,10 @@ water, or how the underlying forecasting model works, and it answers **only**
 from a curated knowledge base with citations, and with a refusal when the
 answer isn't in the corpus.
 
-Built as a companion to [smart-irrigation-ireland](https://github.com/Vignesh22-hub/smart-irrigation-ireland),
+Built as a companion to [smart-irrigation-ireland](https://github.com/vigneshgunnala/smart-irrigation-ireland),
 which forecasts next-day net irrigation requirement for Irish counties.
 
-> **Screenshot placeholder** — add `docs/screenshot.png` after your first run.
+![Smart Agri RAG in retrieval-only mode, answering a question about crop water demand with cited sources](docs/screenshot.png)
 
 ---
 
@@ -81,7 +81,7 @@ laptop with no keys and correct on a server with them.
 ## Quick start
 
 ```bash
-git clone https://github.com/Vignesh22-hub/smart-agri-rag.git
+git clone https://github.com/vigneshgunnala/smart-agri-rag.git
 cd smart-agri-rag
 pip install -r requirements.txt
 
@@ -159,4 +159,4 @@ MIT — see [LICENSE](LICENSE).
 ## Author
 
 **Vignesh Gunnala** — Data & AI Analyst, Limerick, Ireland
-[LinkedIn](https://linkedin.com/in/vigneshgunnala) · [GitHub](https://github.com/Vignesh22-hub) · vigneshgunnala440@gmail.com
+[LinkedIn](https://linkedin.com/in/vigneshgunnala) · [GitHub](https://github.com/vigneshgunnala) · vigneshgunnala440@gmail.com
