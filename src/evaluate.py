@@ -10,7 +10,7 @@ reproducible by anyone who clones the repo:
 
 If an LLM key is present, an optional grounding check also measures how much of
 the generated answer is supported by the retrieved passages (a cheap, local
-stand-in for RAGAS faithfulness; RAGAS itself is wired in behind a flag).
+stand-in for RAGAS faithfulness; RAGAS itself is not included yet).
 """
 from __future__ import annotations
 
